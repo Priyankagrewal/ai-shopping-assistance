@@ -47,7 +47,9 @@ Install required libraries:
 
 pip install numpy pandas scikit-learn matplotlib opencv-python
 
-## Run the Project
+## How to Run
+
+pip install numpy pandas scikit-learn matplotlib opencv-python
 
 python main.py
 
